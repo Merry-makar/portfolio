@@ -145,6 +145,10 @@
       navLinks.forEach(function (a, i) {
         if (i === active) a.setAttribute('data-active', ''); else a.removeAttribute('data-active');
       });
+      var navEl = document.querySelector('.nav');
+      if (navEl) {
+        if (window.scrollY > 32) navEl.setAttribute('data-compact', ''); else navEl.removeAttribute('data-compact');
+      }
       var hero = document.querySelector('.hero');
       if (hero) {
         var y = window.scrollY;

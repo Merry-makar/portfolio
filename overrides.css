@@ -120,3 +120,14 @@ html:lang(ar) .project__shot--art table{direction:ltr;text-align:left}
 .project__shot--fit{background:#0b1224}
 /* stacked cards: fill the sliver outside a card's rounded corner so the card above does not show through it */
 .deck>li{background:var(--bg)}
+
+/* project card CTA: only the arrow is the circle; the label stays on one line with the arrow */
+.project__link > span:not([aria-hidden]){
+  background:none;color:inherit;width:auto;height:auto;border-radius:0;
+  display:inline;place-items:normal;white-space:nowrap
+}
+/* nav: solid plate, hairline and a soft shadow once the page scrolls; the hero state is untouched */
+.nav[data-compact] .nav__plate{
+  box-shadow:inset 0 0 0 1px var(--hair), 0 12px 32px -16px rgb(0 0 0 / .45);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)
+}
