@@ -1,0 +1,122 @@
+/* ---- Merry Sefain portfolio: overrides on the reference stylesheet ---- */
+
+/* hero: tall cut-out instead of a square portrait */
+.hero{--figw:calc(var(--figure) * .686)}
+.hero__figure{width:var(--figw)}
+.hero__person img{height:var(--figure);width:auto;max-width:none}
+.hero__name{gap:calc(var(--figw) * .60);top:41svh}
+.hero__ring{width:64%;top:0}
+
+/* brand marks */
+.stack-item__logo svg{width:22px;height:22px;fill:currentColor;stroke:none}
+.stack-item__logo>b{font:600 9px/1 var(--font-mono);letter-spacing:.02em;text-transform:uppercase;color:currentColor}
+.side .stack-item__logo>b{font-size:9px}
+.tools .stack-item__logo>b{font-size:9px}
+
+/* project art */
+.project__shot--art{display:grid;place-items:center;aspect-ratio:16/10;background:
+  radial-gradient(120% 120% at 15% 0%, rgb(var(--signal-rgb) / 16%), transparent 55%),
+  radial-gradient(90% 90% at 90% 100%, rgb(var(--teal-rgb) / 14%), transparent 60%),
+  linear-gradient(160deg, var(--tile), var(--tile-2))}
+.project__shot--art .art__inner{padding:8%;width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between}
+.project__shot--art .art__label{font:500 11px/1 var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+.project__shot--art .art__big{font-size:clamp(1.6rem,2.6vw,2.4rem);font-weight:500;letter-spacing:-.03em;line-height:1.1;color:var(--ink)}
+.project__shot--art table{width:100%;border-collapse:collapse;font:400 12px/1.5 var(--font-mono);color:var(--ink-2)}
+.project__shot--art th{text-align:start;font-weight:500;color:var(--ink-3);padding:4px 0;border-bottom:1px solid var(--hair-2)}
+.project__shot--art td{padding:5px 0;border-bottom:1px solid var(--hair)}
+.project__shot--art tr[data-best] td{color:var(--ink);font-weight:600}
+.project__shot--art pre{margin:0;font:400 11px/1.65 var(--font-mono);color:var(--ink-2);white-space:pre-wrap}
+.project__shot--art pre b{color:var(--signal-ink);font-weight:500}
+.project__shot--art pre i{color:var(--teal-ink);font-style:normal}
+
+/* project meta link row */
+.project__repo{display:inline-flex;align-items:center;gap:6px;margin-inline-start:14px;font:400 12px/1 var(--font-mono);color:var(--ink-3)}
+.project__repo:hover{color:var(--ink)}
+.project__links{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:22px}
+
+/* arabic: no negative tracking, no serif accents */
+[lang=ar]{--track-hero:0em;--track-title:0em;--track-label:.04em}
+[lang=ar] .hero__name,[lang=ar] .title,[lang=ar] .project__title,[lang=ar] .certificate__title,[lang=ar] .index__title{letter-spacing:0}
+[lang=ar] em{font-style:normal;font-family:var(--font-arabic);font-weight:500}
+[lang=ar] .hero__name{font-weight:700}
+[lang=ar] .band__item b{letter-spacing:0}
+
+/* small screen: stack the name */
+@media (max-width:860px){
+  .hero__figure{width:var(--figure)}
+  .hero__person img{height:auto;width:100%}
+  .hero__name{gap:.18em;top:auto}
+}
+
+/* tone fallback so a missing data-tone never drops the card background */
+.project,.side,.job,.answer{--tone-rgb:var(--signal-rgb);--tone:var(--signal);--tone-ink:var(--signal-ink)}
+
+/* project shot: browser bar like the reference */
+.project__shot{display:block}
+.shot__bar{display:flex;align-items:center;gap:6px;height:32px;padding:0 12px;background:var(--bg-3);border-bottom:1px solid var(--hair);position:relative}
+.shot__bar i{width:8px;height:8px;border-radius:50%;background:var(--ink-4)}
+.shot__bar span{position:absolute;inset-inline:60px;text-align:center;font:400 11px/1 var(--font-mono);color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.project__shot--art .shot__bar{border-bottom-color:var(--hair)}
+.project__shot--art{display:block;aspect-ratio:auto}
+.project__shot--art .art__inner{aspect-ratio:16/10;height:auto;display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:6% 7%}
+
+/* force the browser bar to span the shot */
+.project__shot .shot__bar{width:100%;flex:none;box-sizing:border-box}
+/* project text column: fit the 560px card without clipping */
+.project__text{padding:clamp(20px,2.4vw,34px)}
+.project__title{font-size:clamp(1.6rem,2.9vw,3rem);line-height:1.02}
+.project__body{margin-top:12px;font-size:clamp(.9rem,1vw,1rem);line-height:1.5}
+.project__meta{font-size:13px;gap:10px}
+.chips{margin-top:14px}
+.project__links{margin-top:16px}
+.project__link{margin-top:0;gap:10px;font-size:14px}
+.project__repo{font-size:11px;margin-inline-start:10px}
+
+.project{grid-template-rows:minmax(0,1fr)}
+.project__text{min-height:0}
+.project__visual{padding-block:26px;min-height:0;overflow:hidden}
+
+/* journey panels: wider for english copy, clearing the nav */
+.panel--main{width:min(470px,62%);top:104px}
+.panel--side{width:min(392px,55%);top:284px}
+.tools li b{white-space:normal}
+.tools{min-height:0}
+.journey__panels{height:1080px}
+
+/* dark theme: lift the figure off the black background */
+[data-theme=dark] .hero__figure::before{content:"";position:absolute;inset:-8% -18% 0;pointer-events:none;background:radial-gradient(52% 46% at 50% 42%, rgb(255 255 255 / 13%), transparent 72%);filter:blur(24px)}
+[data-theme=dark] .hero__ring{background:radial-gradient(closest-side, rgb(var(--signal-rgb) / 30%), rgb(var(--signal-rgb) / 8%) 62%, transparent 78%)}
+
+/* journey: give the panels column more room so the overlap stays a sliver */
+.journey{grid-template-columns:minmax(0,4.2fr) minmax(0,7.8fr)}
+.panel--side{width:min(360px,49%);top:284px}
+.panel--main{width:min(430px,57%);top:104px}
+
+/* keep toolkit text clear of the panel overlap */
+.panel--side .panel__tabs{padding-inline-end:36px}
+.panel--side .tools{padding-inline-end:46px}
+.panel--side .panel__bar{padding-inline-end:14px}
+
+[data-theme=dark] .hero__figure::before{background:radial-gradient(54% 50% at 50% 44%, rgb(255 255 255 / 18%), transparent 74%)}
+
+[lang=ar] .hero__name{font-size:min(9vw,23svh)}
+[lang=ar] .hero__name{gap:calc(var(--figw) * .52)}
+
+[lang=ar] .hero__name{font-size:min(7.6vw,19.5svh)}
+[lang=ar] .hero__name{gap:calc(var(--figw) * .72)}
+
+html:lang(ar) .hero__name{font-size:min(8vw,20svh);gap:calc(var(--figw) * .68)}
+
+/* bidi: keep Latin and numeric values in their authored order inside the Arabic layout */
+.channels b > span[dir="ltr"], .footer__legal span[dir="ltr"]{unicode-bidi:isolate;direction:ltr}
+
+/* rtl: the project shot bleeds 12% past its column; mirror the bleed so the same part of the screenshot stays visible */
+html:lang(ar) .project__shot{width:100%;margin-inline-start:0}
+html:lang(ar) .project__shot--art pre,
+html:lang(ar) .project__shot--art table{direction:ltr;text-align:left}
+
+/* Dokan card: image is cropped to the card's visual aspect, so it sits flush instead of bleeding */
+.project__shot--fit{width:100%;margin-inline-start:0}
+.project__shot--fit{background:#0b1224}
+/* stacked cards: fill the sliver outside a card's rounded corner so the card above does not show through it */
+.deck>li{background:var(--bg)}

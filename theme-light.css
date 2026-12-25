@@ -1,0 +1,47 @@
+:root{
+  --bg:#f2f1ee;
+  --bg-2:#edebe6;
+  --bg-3:#e9e7e1;
+  --tile:#fbfaf8;
+  --tile-2:#f5f3ef;
+  --ink:#0b0b0c;
+  --ink-rgb:11 11 12;
+  --ink-2:#0b0b0cbd;
+  --ink-3:#0b0b0ca3;
+  --ink-4:#0b0b0c70;
+  --hair:#0b0b0c1f;
+  --hair-2:#0b0b0c33;
+  --plate:#fbfaf8f7;
+  --ivory:#e2b270;
+  --ivory-rgb:226 178 112;
+  --signal-ink:#b93a06;
+  --amber-ink:#8f5600;
+  --teal-ink:#0a7468;
+  --ivory-ink:#86581c;
+  --border:#0b0b0c33;
+  --input:#0b0b0c33;
+  --ring:rgb(255 90 26);
+  --primary:#0b0b0c;
+  --primary-foreground:#f2f1ee;
+  --secondary:#fbfaf8;
+  --secondary-foreground:#0b0b0c;
+  --muted-surface:#f5f3ef;
+  --muted-foreground:#0b0b0ca3;
+  --accent:#fbfaf8;
+  --accent-foreground:#0b0b0c;
+  --surface:#fbfaf8;
+  --surface-2:#f5f3ef;
+  --background:#f2f1ee;
+  --foreground:#0b0b0c;
+  --destructive:#e5484d;
+  --destructive-foreground:#fff;
+  --flow:1;
+  --track-hero:-.058em;
+  --track-title:-.045em;
+  --track-label:.14em;
+  --lead-hero:.92;
+  --lead-title:.98;
+  --gutter:clamp(16px, 3.9vw, 56px);
+  --nav-h:56px;
+}
+html[dir=rtl]{--flow:-1}

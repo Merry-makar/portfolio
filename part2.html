@@ -1,0 +1,296 @@
+<section class="projects" id="projects" aria-labelledby="projects-title">
+  <header class="projects__head">
+    <div>
+      <p class="eyebrow"><span class="dot"></span><span data-i18n="projects.eyebrow">Selected work</span></p>
+      <h2 class="title title--large" id="projects-title">
+        <span class="split" data-split="auto">
+          <span class="sr-only" data-i18n="projects.title">Selected work</span>
+          <span aria-hidden="true" data-i18n="projects.titleHtml"><span><span class="split__mask"><span class="split__word" style="--i:0">Selected</span></span> <span class="split__mask"><span class="split__word" style="--i:1"><em>work</em></span></span></span></span>
+        </span>
+      </h2>
+    </div>
+    <p class="projects__intro" data-i18n="projects.intro">Four projects, from a live blood-donation platform to the automation suites I wrote and ran against it.</p>
+  </header>
+
+  <ol class="deck">
+    <li style="--i:0" data-tone="signal">
+      <article class="project">
+        <i class="project__light" aria-hidden="true"></i>
+        <div class="project__text">
+          <p class="project__meta"><span>01<i>/04</i></span><span data-i18n="p1.tag">Blood donation platform</span></p>
+          <h3 class="project__title">Nuqtat Dam</h3>
+          <p class="project__body" data-i18n="p1.body">Blood-donation platform: donor availability, Rh-aware matching, requests and inventory. Angular, Node and MongoDB.</p>
+          <ul class="chips"><li>Angular</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Vercel</li></ul>
+          <div class="project__links">
+            <a class="project__link" href="https://nuqtat-dam-frontend.vercel.app" target="_blank" rel="noreferrer" aria-label="Open the live project: Nuqtat Dam"><span data-i18n="common.view">View project</span> <span aria-hidden="true"><!--ICON:arrow-up-right--></span></a>
+            <a class="project__repo" href="https://github.com/merrysefain25" target="_blank" rel="noreferrer">github.com/merrysefain25</a>
+          </div>
+        </div>
+        <div class="project__visual">
+          <div class="project__shot"><div class="shot__bar"><i></i><i></i><i></i><span>nuqtat-dam-frontend.vercel.app</span></div><img src="assets/projects/nuqtat-1.png" alt="Nuqtat Dam home page: a blood bank management system landing screen" width="1280" height="800" loading="lazy" decoding="async"></div>
+        </div>
+        <i class="project__shade" aria-hidden="true"></i>
+      </article>
+    </li>
+
+    <li style="--i:1" data-tone="teal">
+      <article class="project">
+        <i class="project__light" aria-hidden="true"></i>
+        <div class="project__text">
+          <p class="project__meta"><span>02<i>/04</i></span><span data-i18n="p2.tag">E-commerce</span></p>
+          <h3 class="project__title">Angular Store &amp; API</h3>
+          <p class="project__body" data-i18n="p2.body">A course project: an Angular storefront and admin dashboard on a Node/Express API, built to a lecturer's reference pattern. Demo data only; no public repository or live link yet.</p>
+          <ul class="chips"><li>Angular</li><li>Node.js</li><li>Express</li><li>REST API</li></ul>
+        </div>
+        <div class="project__visual">
+          <div class="project__shot project__shot--fit"><div class="shot__bar"><i></i><i></i><i></i><span>Dokan · local build</span></div><img src="assets/projects/dokan-1.png" alt="Dokan admin dashboard: the Overview screen with product, user and order counters, beside the storefront navigation" width="1440" height="900" loading="lazy" decoding="async"></div>
+        </div>
+        <i class="project__shade" aria-hidden="true"></i>
+      </article>
+    </li>
+
+    <li style="--i:2" data-tone="amber">
+      <article class="project">
+        <i class="project__light" aria-hidden="true"></i>
+        <div class="project__text">
+          <p class="project__meta"><span>03<i>/04</i></span><span data-i18n="p3.tag">UI automation</span></p>
+          <h3 class="project__title">Swag Labs Automation</h3>
+          <p class="project__body" data-i18n="p3.body">A Selenium and TestNG suite over the SauceDemo store: Page Object Model, data-driven login, cart and inventory checks.</p>
+          <ul class="chips"><li>Java</li><li>Selenium WebDriver</li><li>TestNG</li><li>Page Object Model</li><li>JSON data-driven</li></ul>
+          <div class="project__links">
+            <a class="project__link" href="https://github.com/Merry-makar/SwagAutomationAssigment" target="_blank" rel="noreferrer" aria-label="Open the repository: Swag Labs Automation"><span data-i18n="common.view">View project</span> <span aria-hidden="true"><!--ICON:arrow-up-right--></span></a>
+            <a class="project__repo" href="https://github.com/Merry-makar/SwagAutomationAssigment" target="_blank" rel="noreferrer">SwagAutomationAssigment</a>
+          </div>
+        </div>
+        <div class="project__visual">
+          <div class="project__shot project__shot--art"><div class="shot__bar"><i></i><i></i><i></i><span>github.com/Merry-makar/SwagAutomationAssigment</span></div>
+            <div class="art__inner">
+              <span class="art__label" dir="ltr">src/test/java/pages/InventoryPage.java</span>
+              <pre><b>public</b> <b>void</b> addProduct(String name) {
+  driver.findElement(addToCartBtn(name)).click();
+}
+
+<b>public</b> <b>int</b> getProductsCount() {
+  List&lt;WebElement&gt; productList =
+      driver.findElements(products);
+  <b>return</b> productList.size();
+}</pre>
+              <span class="art__big" data-i18n="p3.artBig">Pages, tests, assertions.</span>
+            </div>
+          </div>
+        </div>
+        <i class="project__shade" aria-hidden="true"></i>
+      </article>
+    </li>
+
+    <li style="--i:3" data-tone="ivory">
+      <article class="project">
+        <i class="project__light" aria-hidden="true"></i>
+        <div class="project__text">
+          <p class="project__meta"><span>04<i>/04</i></span><span data-i18n="p4.tag">Machine learning</span></p>
+          <h3 class="project__title">House Price Prediction</h3>
+          <p class="project__body" data-i18n="p4.body">An end-to-end ML app: 187k listings cleaned, three regressors compared, the best served through FastAPI to a React form.</p>
+          <ul class="chips"><li>Python</li><li>scikit-learn</li><li>FastAPI</li><li>React</li><li>TypeScript</li></ul>
+          <div class="project__links">
+            <a class="project__link" href="https://github.com/Merry-makar/house-price-prediction-app" target="_blank" rel="noreferrer" aria-label="Open the repository: House Price Prediction"><span data-i18n="common.view">View project</span> <span aria-hidden="true"><!--ICON:arrow-up-right--></span></a>
+            <a class="project__repo" href="https://github.com/Merry-makar/house-price-prediction-app" target="_blank" rel="noreferrer">house-price-prediction-app</a>
+          </div>
+        </div>
+        <div class="project__visual">
+          <div class="project__shot project__shot--art"><div class="shot__bar"><i></i><i></i><i></i><span>github.com/Merry-makar/house-price-prediction-app</span></div>
+            <div class="art__inner">
+              <span class="art__label" data-i18n="p4.artLabel">Model comparison · 5-fold CV on the chosen model</span>
+              <table>
+                <tr><th data-i18n="p4.th1">Model</th><th>MAE</th><th>R²</th></tr>
+                <tr><td>Linear Regression</td><td>4,552,735</td><td>0.720</td></tr>
+                <tr data-best><td>Random Forest</td><td>1,181,357</td><td>0.914</td></tr>
+                <tr><td>Gradient Boosting</td><td>2,791,418</td><td>0.873</td></tr>
+              </table>
+              <span class="art__big" data-i18n="p4.artBig">Cleaned, trained, served.</span>
+            </div>
+          </div>
+        </div>
+        <i class="project__shade" aria-hidden="true"></i>
+      </article>
+    </li>
+  </ol>
+</section>
+
+<section class="about" id="about">
+  <div class="about__top">
+    <div>
+      <p class="eyebrow"><span class="dot"></span><span data-i18n="about.eyebrow">About</span></p>
+      <h2 class="title title--large" id="about-title">
+        <span class="split" data-split="auto">
+          <span class="sr-only" data-i18n="about.title">Nothing ships on a hunch</span>
+          <span aria-hidden="true" data-i18n="about.titleHtml"><span><span class="split__mask"><span class="split__word" style="--i:0">Nothing</span></span> <span class="split__mask"><span class="split__word" style="--i:1">ships</span></span> <span class="split__mask"><span class="split__word" style="--i:2">on</span></span> <span class="split__mask"><span class="split__word" style="--i:3">a</span></span> <span class="split__mask"><span class="split__word" style="--i:4"><em>hunch</em></span></span></span></span>
+        </span>
+      </h2>
+    </div>
+    <p class="about__lead" data-i18n="about.lead">A bug that reaches a user is a bug nobody looked for. I would rather be the person who looked.</p>
+  </div>
+
+  <div class="about__grid">
+    <div class="about__bio">
+      <p data-i18n="about.p1">I'm Merry Sefain Makar Abdo, a software QA engineer and computer science student in Sharqia, Egypt. I came into testing through the ISTQB foundation syllabus and kept going: test design techniques, API collections in Postman, Selenium frameworks in Java, and SQL checks against the database behind the screen.</p>
+      <p data-i18n="about.p2">My work so far is training and my own projects, and I label it that way. That means real test cases, real defect reports and real automation runs, done on practice systems and on a platform I built myself. I'm looking for a QA role or internship where that turns into production work.</p>
+      <a class="cta" href="assets/Merry-Sefain-CV.pdf" download="Merry-Sefain-CV.pdf"><span class="cta__label" data-i18n="hero.cv">Download CV</span><span class="cta__icon" aria-hidden="true"><!--ICON:arrow-down--></span></a>
+    </div>
+    <ul class="sides">
+      <li style="--d:0ms" data-tone="signal">
+        <div class="side">
+          <i class="side__light" aria-hidden="true"></i>
+          <!--ICON:code-xml-->
+          <h3 data-i18n="about.s1">Testing &amp; automation</h3>
+          <div class="side__logos">
+            <!--BRAND:selenium--><!--BRAND:cucumber--><!--ICONBRAND:code-xml:2EAD33:Playwright--><!--BRAND:apachejmeter-->
+          </div>
+        </div>
+      </li>
+      <li style="--d:80ms" data-tone="teal">
+        <div class="side">
+          <i class="side__light" aria-hidden="true"></i>
+          <!--ICON:sparkles-->
+          <h3 data-i18n="about.s2">API &amp; database</h3>
+          <div class="side__logos">
+            <!--BRAND:postman--><!--ICONBRAND:check:D22128:TestNG--><!--BRAND:mysql--><!--ICONBRAND:arrow-up-right:0B6E4F:REST Assured-->
+          </div>
+        </div>
+      </li>
+      <li style="--d:160ms" data-tone="amber">
+        <div class="side">
+          <i class="side__light" aria-hidden="true"></i>
+          <!--ICON:pen-tool-->
+          <h3 data-i18n="about.s3">Programming</h3>
+          <div class="side__logos">
+            <!--BRAND:openjdk--><!--BRAND:python--><!--BRAND:typescript--><!--BRAND:nodedotjs-->
+          </div>
+        </div>
+      </li>
+      <li style="--d:240ms" data-tone="ivory">
+        <div class="side">
+          <i class="side__light" aria-hidden="true"></i>
+          <!--ICON:chart-no-axes-combined-->
+          <h3 data-i18n="about.s4">Tools &amp; workflow</h3>
+          <div class="side__logos">
+            <!--BRAND:jira--><!--BRAND:github--><!--BRAND:angular--><!--BRAND:mongodb-->
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" aria-hidden="true" dir="ltr">
+  <div class="band__row">
+    <span class="band__half">
+      <span class="band__item"><b>Manual testing</b><i></i></span>
+      <span class="band__item"><b>Test design</b><i></i></span>
+      <span class="band__item"><b>API testing</b><i></i></span>
+      <span class="band__item"><b>Selenium automation</b><i></i></span>
+      <span class="band__item"><b>SQL validation</b><i></i></span>
+      <span class="band__item"><b>Arabic RTL checks</b><i></i></span>
+    </span>
+    <span class="band__half">
+      <span class="band__item"><b>Manual testing</b><i></i></span>
+      <span class="band__item"><b>Test design</b><i></i></span>
+      <span class="band__item"><b>API testing</b><i></i></span>
+      <span class="band__item"><b>Selenium automation</b><i></i></span>
+      <span class="band__item"><b>SQL validation</b><i></i></span>
+      <span class="band__item"><b>Arabic RTL checks</b><i></i></span>
+    </span>
+  </div>
+  <div class="band__row">
+    <span class="band__half">
+      <span class="band__item"><b>Arabic RTL checks</b><i></i></span>
+      <span class="band__item"><b>SQL validation</b><i></i></span>
+      <span class="band__item"><b>Selenium automation</b><i></i></span>
+      <span class="band__item"><b>API testing</b><i></i></span>
+      <span class="band__item"><b>Test design</b><i></i></span>
+      <span class="band__item"><b>Manual testing</b><i></i></span>
+    </span>
+    <span class="band__half">
+      <span class="band__item"><b>Arabic RTL checks</b><i></i></span>
+      <span class="band__item"><b>SQL validation</b><i></i></span>
+      <span class="band__item"><b>Selenium automation</b><i></i></span>
+      <span class="band__item"><b>API testing</b><i></i></span>
+      <span class="band__item"><b>Test design</b><i></i></span>
+      <span class="band__item"><b>Manual testing</b><i></i></span>
+    </span>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <header class="section-head">
+    <p class="eyebrow" data-i18n="services.eyebrow">What I do</p>
+    <div>
+      <h2 class="title" id="services-title">
+        <span class="split" data-split="auto">
+          <span class="sr-only" data-i18n="services.title">From requirement to report</span>
+          <span aria-hidden="true" data-i18n="services.titleHtml"><span><span class="split__mask"><span class="split__word" style="--i:0">From</span></span> <span class="split__mask"><span class="split__word" style="--i:1">requirement</span></span> <span class="split__mask"><span class="split__word" style="--i:2">to</span></span> <span class="split__mask"><span class="split__word" style="--i:3"><em>report</em></span></span></span></span>
+        </span>
+      </h2>
+      <p class="section-head__intro" data-i18n="services.intro">Six things I can do on a real project today, in the order a release usually needs them.</p>
+    </div>
+  </header>
+  <ol class="index">
+    <li class="index__row" data-tone="signal">
+      <span class="index__number">01</span>
+      <h3 class="index__title" data-i18n="srv1.t">Manual &amp; functional testing</h3>
+      <div class="index__text">
+        <p data-i18n="srv1.p">Test cases built from the requirements, executed and recorded, with defects written so a developer can reproduce them on the first try.</p>
+        <p class="index__points" data-i18n="srv1.pts">Functional, regression and smoke passes · Severity and priority · Exploratory passes on real user flows</p>
+      </div>
+      <div class="index__demo" aria-hidden="true"><div class="demo demo--pen"><svg viewBox="0 0 180 90" aria-hidden="true"><path class="demo__guide" d="M22 70 60 14M158 70 120 14"></path><path class="demo__curve" pathLength="1" d="M22 70C60 14 120 14 158 70"></path><circle cx="60" cy="14" r="3"></circle><circle cx="120" cy="14" r="3"></circle><path class="demo__node" d="M18 66h8v8h-8zM154 66h8v8h-8z"></path></svg></div></div>
+    </li>
+    <li class="index__row" data-tone="amber">
+      <span class="index__number">02</span>
+      <h3 class="index__title" data-i18n="srv2.t">Test documentation &amp; bug reporting</h3>
+      <div class="index__text">
+        <p data-i18n="srv2.p">Test plans, test cases and bug reports in a structure the team can pick up and keep using after I hand it over.</p>
+        <p class="index__points" data-i18n="srv2.pts">Test plans and case libraries · Jira tickets with steps and evidence · Requirement-to-result traceability</p>
+      </div>
+      <div class="index__demo" aria-hidden="true"><div class="demo demo--ui"><i class="demo__switch"></i><i class="demo__slider"></i><svg viewBox="0 0 18 22" aria-hidden="true"><path d="M2 1.5v16l4.2-3.8 2.8 6.3 2.8-1.2-2.8-6.2h5.6z"></path></svg></div></div>
+    </li>
+    <li class="index__row" data-tone="teal">
+      <span class="index__number">03</span>
+      <h3 class="index__title" data-i18n="srv3.t">API testing</h3>
+      <div class="index__text">
+        <p data-i18n="srv3.p">Endpoints checked for status codes, response schemas and the edge-case payloads that break things, not only the happy path.</p>
+        <p class="index__points" data-i18n="srv3.pts">Postman collections · REST Assured automation · Boundary and negative payloads</p>
+      </div>
+      <div class="index__demo" aria-hidden="true"><div class="demo demo--stack"><i>UI</i><i>API</i><i>DB</i><b></b></div></div>
+    </li>
+    <li class="index__row" data-tone="ivory">
+      <span class="index__number">04</span>
+      <h3 class="index__title" data-i18n="srv4.t">Automation with Selenium</h3>
+      <div class="index__text">
+        <p data-i18n="srv4.p">Java and TestNG frameworks on the Page Object Model, with data-driven tests and waits that hold up on a slow day.</p>
+        <p class="index__points" data-i18n="srv4.pts">Page Object Model structure · Data-driven tests from JSON · Cucumber BDD scenarios</p>
+      </div>
+      <div class="index__demo" aria-hidden="true"><div class="demo demo--web"><div><i></i><i></i><i></i><i></i></div></div></div>
+    </li>
+    <li class="index__row" data-tone="signal">
+      <span class="index__number">05</span>
+      <h3 class="index__title" data-i18n="srv5.t">Database testing</h3>
+      <div class="index__text">
+        <p data-i18n="srv5.p">Checking that what the screen shows is what the database actually holds, before and after a transaction.</p>
+        <p class="index__points" data-i18n="srv5.pts">SQL joins and data validation · Integrity checks after writes · MySQL Workbench</p>
+      </div>
+      <div class="index__demo" aria-hidden="true"><div class="demo demo--growth"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </li>
+    <li class="index__row" data-tone="amber">
+      <span class="index__number">06</span>
+      <h3 class="index__title" data-i18n="srv6.t">Arabic RTL &amp; mobile testing</h3>
+      <div class="index__text">
+        <p data-i18n="srv6.p">Flows and layouts checked in Arabic, right to left, and on a phone screen, because that is how most of the audience meets the product.</p>
+        <p class="index__points" data-i18n="srv6.pts">RTL layout and text overflow · Responsive and mobile passes · Bilingual content consistency</p>
+      </div>
+      <div class="index__demo" aria-hidden="true"><div class="demo demo--ai"><i class="demo__frame"></i><i class="demo__subject"></i><i class="demo__box"></i><i class="demo__scan"></i></div></div>
+    </li>
+  </ol>
+  <p class="also">
+    <span data-i18n="services.also">Also working with</span>
+    <b>Postman</b><b>REST Assured</b><b>Playwright</b><b>Apache JMeter</b><b>MySQL Workbench</b><b>Git &amp; GitHub</b>
+  </p>
+</section>
